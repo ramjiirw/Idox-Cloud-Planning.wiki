@@ -22,7 +22,7 @@
 
 ## Idox Cloud Training URL
 
-https://gb-build-idoxtest.tascomi.com/
+
 <br><br>
 
 ## Idox Cloud Training User Logins  
