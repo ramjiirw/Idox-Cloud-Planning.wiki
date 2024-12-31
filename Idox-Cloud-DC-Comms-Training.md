@@ -17,7 +17,7 @@
 
 ## Course PowerPoint
 
-[Idox Cloud BC Communications Training.pdf](https://github.com/user-attachments/files/17395200/Idox.Cloud.BC.Communications.Training.pdf)  <br><br>
+
 
 
 ## Idox Cloud Training URL
