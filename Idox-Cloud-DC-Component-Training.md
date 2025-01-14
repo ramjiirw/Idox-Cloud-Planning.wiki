@@ -18,7 +18,7 @@ Please ensure to action what is required in the form, including <u>the section(s
 
 https://gb-planning-idoxtest.tascomi.com/authgate/  <br><br>
 
-## Idox Cloud Training User Logins  <br><br>
+## Idox Cloud Training User Logins  <br>
 
 ![image](https://github.com/user-attachments/assets/1705d9da-558a-4b6e-a0ef-f3a7c2bb6caa)  <br><br>
 ![image](https://github.com/user-attachments/assets/70dd0169-bd6b-451d-ae53-c787cbf98ae3)  <br><br>
