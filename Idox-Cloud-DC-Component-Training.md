@@ -9,6 +9,11 @@ Please ensure to action what is required in the form, including <u>the section(s
 ![image](https://github.com/user-attachments/assets/b3f4131f-e690-47ae-829a-c147da40eb3a)
 ![image](https://github.com/user-attachments/assets/a937b436-b3c9-49ef-a131-fb0ec549233d)
 
+## Course Profile - Planning Component Module Overview
+
+![image](https://github.com/user-attachments/assets/ea2a74f9-a6fe-407e-9997-06c39c658e45)  <br><br>
+
+
 ## Idox Cloud Training URL
 
 https://gb-planning-idoxtest.tascomi.com/authgate/  <br><br>
@@ -17,4 +22,8 @@ https://gb-planning-idoxtest.tascomi.com/authgate/  <br><br>
 
 ![image](https://github.com/user-attachments/assets/1705d9da-558a-4b6e-a0ef-f3a7c2bb6caa)  <br><br>
 ![image](https://github.com/user-attachments/assets/70dd0169-bd6b-451d-ae53-c787cbf98ae3)  <br><br>
+
+
+
+
 
