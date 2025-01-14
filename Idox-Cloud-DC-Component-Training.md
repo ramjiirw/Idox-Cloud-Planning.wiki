@@ -1,6 +1,8 @@
 ## Idox Cloud Training Environment Form
 
-**Please ensure to action what is required in the form, including <u>the section(s) in yellow</u>**
+**Please ensure to action what is required in the form, including <u>the section(s) in yellow</u>**  <br><br>
+
+**Idox highly recommend the use of two screens during the training**
 
 ![image](https://github.com/user-attachments/assets/ebcf2ee9-204b-4d78-a7f1-4885765d805f)
 ![image](https://github.com/user-attachments/assets/3e39bcd2-d028-43a7-95e8-12c5d16aad4b)
