@@ -15,55 +15,6 @@ https://gb-planning-idoxtest.tascomi.com/authgate/  <br><br>
 
 ## Idox Cloud Training User Logins  <br>
 
-![image](https://github.com/user-attachments/assets/3d5ab3c0-11a0-430d-a16c-136ce6ad3f07)  <br><br>
-![image](https://github.com/user-attachments/assets/62952ffe-e0d7-4f41-a2ed-ca4baf11331e)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/7bf21b27-f8f8-4020-bef9-642732800a02)  <br><br>
+![image](https://github.com/user-attachments/assets/8d5777ee-3802-4b25-bcc3-7a446a1f501e)  <br><br>
 
