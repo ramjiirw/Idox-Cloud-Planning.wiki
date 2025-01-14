@@ -11,7 +11,7 @@ Please ensure to action what is required in the form, including <u>the section(s
 
 ## Course Profile - Planning Component Module Overview
 
-![image](https://github.com/user-attachments/assets/ea2a74f9-a6fe-407e-9997-06c39c658e45)  <br><br>
+<br>  ![image](https://github.com/user-attachments/assets/ea2a74f9-a6fe-407e-9997-06c39c658e45)  <br><br>
 
 
 ## Idox Cloud Training URL
