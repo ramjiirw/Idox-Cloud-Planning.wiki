@@ -48,7 +48,20 @@ Officer Job Title: {$Application->Officer->job_title}  <br>
 
 Officer Email: {$Application->Officer->email}  <br>
 
-Total Fee Paid: {$Application->total_fee_paid}
+Total Fee Paid: {$Application->total_fee_paid}  <br><br>
+
+## Smarty Codes: Date Formatting  <br>
+e.g. 1 January 2025 <br>
+This is the Coding for Formatting a date that can be added to the Smarty Code: <b>|date_format:"%e %B %Y"}</b> <br>
+
+Formatted Today's Date:  <br>
+{$smarty.now|date_format:"%e %B %Y"}  <br><br>
+
+Format Date: Valid Date: {$Application->valid_date|date_format:"%d/%m/%Y"}  <br>
+Long Date: Valid Date: {$Application->valid_date|date_format:"%d %B %Y"}  <br>
+
+
+
 
 
 
