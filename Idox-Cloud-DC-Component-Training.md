@@ -78,7 +78,19 @@ Application Type: {if $Application->ApplicationType->code == "FULL"}This is a Fu
 
 **IF  Contains**  <br>
 
-{if $Application->DecisionType->name|strstr:Grant}The application has been Granted subject to conditions{/if}
+{if $Application->DecisionType->name|strstr:Grant}The application has been Granted subject to conditions{/if}   <br><br>
+
+**IF Null/Empty (No Ward)**  <br>
+
+{if empty ($Application->Applicant->ward_code)}The application has no Ward selected{/if}
+
+**IF Else (If No Agent then Applicant)**  <br>
+
+{If !empty($Application->Agent->surname)} Agent Name: {$Application->Agent->firstname} {$Application->Agent->surname}{else} Applicant Name: {$Application->Applicant->firstname} {$Application->Applicant->surname}{/if}   <br><br>
+
+**IF Else Agents/Applicant's Address (If No Agent then Applicant Name & Address)**  <br>
+
+{If !empty($Application->Agent->surname)} Agent Name & Address: {$Application->Agent->firstname} {$Application->Agent->surname}, {$Application->Agent->Location->formatted_display_address}.{else} Applicant Name & Address: {$Application->Applicant->firstname} {$Application->Applicant->surname}, {$Application->Applicant->Location->formatted_display_address}.{/if}}   <br><br>
 
 
 
