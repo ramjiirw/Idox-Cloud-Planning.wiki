@@ -61,7 +61,7 @@ Format Date: Valid Date: {$Application->valid_date|date_format:"%d/%m/%Y"}  <br>
 Long Date: Valid Date: {$Application->valid_date|date_format:"%d %B %Y"}  <br>
 
 
-## Smarty Codes: Calculating Dates (Paste as Plain Text)  <br>
+## Smarty Codes: Calculating Dates  <br>
 
 Today's Date + 14 Days: {"+14 days"|strtotime|date_format:"%d %B %Y"}  <br>
 
