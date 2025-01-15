@@ -45,7 +45,12 @@ Application Type Description: {$Application->ApplicationType->name}  <br>
 
 Officer Name: {$Application->Officer->forename} {$Application->Officer->surname}  <br>
 Officer Job Title: {$Application->Officer->job_title}  <br>
+
 Officer Email: {$Application->Officer->email}  <br>
+
+Total Fee Paid: {$Application->total_fee_paid}
+
+
 
 
 
