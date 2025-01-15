@@ -66,10 +66,10 @@ Long Date: Valid Date: {$Application->valid_date|date_format:"%d %B %Y"}  <br>
 Today's Date + 14 Days: {"+14 days"|strtotime|date_format:"%d %B %Y"}  <br>
 
 
-Valid Date: {$Application->valid_date|date_format:"%d-%m-%Y"}   <br>
-{assign var="date" value= $Application->valid_date|@strtotime + (60*60*24*14)}   <br>
-{assign var="date2" value=$date|date_format:"%d %B %Y"}   <br>
-Valid Date +14 Days: {$date2}   <br>
+Valid Date: {$Application->valid_date|date_format:"%d-%m-%Y"}
+{assign var="date" value= $Application->valid_date|@strtotime + (60*60*24*14)}
+{assign var="date2" value=$date|date_format:"%d %B %Y"}
+Valid Date +14 Days: {$date2}
 
 
 
