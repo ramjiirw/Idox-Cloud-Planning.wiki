@@ -34,7 +34,19 @@ https://gb-planning-idoxtest.tascomi.com/authgate/  <br><br>
 
 Site Address One Line: {$Application->SiteAddress->formatted_display_address}  <br>
 Site Address Long Address BLOCK: {$Application->SiteAddress->formatted_long_address}  <br>
-Site Address Short Address: {$Application->SiteAddress->formatted_display_short_address}  <br>
+Site Address Short Address: {$Application->SiteAddress->formatted_display_short_address}  <br><br>
+
+Proposal: {$Application->proposal}  <br>
+
+Valid Date: {$Application->valid_date|date_format:"%d-%m-%Y"}  <br>
+
+Application Type Code: {$Application->ApplicationType->code}  <br>
+Application Type Description: {$Application->ApplicationType->name}  <br>
+
+Officer Name: {$Application->Officer->forename} {$Application->Officer->surname}  <br>
+Officer Job Title: {$Application->Officer->job_title}  <br>
+Officer Email: {$Application->Officer->email}  <br>
+
 
 
 
