@@ -72,7 +72,7 @@ Proposal Strip Carriage Return: {$Application->proposal|htmlspecialchars_decode|
 
 ## Conditional Smarty Codes  <br>
 
-**IF Equals ==**  <br>
+**IF Equals**  <br>
 
 Application Type: {if $Application->ApplicationType->code == "FULL"}This is a Full Application{/if}   <br><br>
 
