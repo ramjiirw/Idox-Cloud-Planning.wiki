@@ -61,6 +61,25 @@ Format Date: Valid Date: {$Application->valid_date|date_format:"%d/%m/%Y"}  <br>
 Long Date: Valid Date: {$Application->valid_date|date_format:"%d %B %Y"}  <br>
 
 
+## Smarty Codes: Calculating Dates  <br>
+
+
+
+## Strip RTF  <br>
+
+Proposal: {$Application->proposal}  <br>
+Proposal Strip Carriage Return: {$Application->proposal|htmlspecialchars_decode|strip_tags}    <br><br>
+
+## Conditional Smarty Codes  <br>
+
+**IF Equals ==**  <br>
+
+Application Type: {if $Application->ApplicationType->code == "FULL"}This is a Full Application{/if}   <br><br>
+
+**IF  Contains**  <br>
+
+{if $Application->DecisionType->name|strstr:Grant}The application has been Granted subject to conditions{/if}
+
 
 
 
