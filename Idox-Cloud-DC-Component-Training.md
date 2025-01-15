@@ -23,7 +23,18 @@ https://gb-planning-idoxtest.tascomi.com/authgate/  <br><br>
 ![image](https://github.com/user-attachments/assets/1705d9da-558a-4b6e-a0ef-f3a7c2bb6caa)  <br><br>
 ![image](https://github.com/user-attachments/assets/70dd0169-bd6b-451d-ae53-c787cbf98ae3)  <br><br>
 
+# Smarty Codes  <br>
 
+<br>Today's Date:  <br>
+{$smarty.now|date_format:"%D"}  <br><br>
+
+ Application Reference: {$Application->application_reference_number}  <br><br>
+
+**Address**  <br>
+
+Site Address One Line: {$Application->SiteAddress->formatted_display_address}  <br>
+Site Address Long Address BLOCK: {$Application->SiteAddress->formatted_long_address}  <br>
+Site Address Short Address: {$Application->SiteAddress->formatted_display_short_address}  <br>
 
 
 
