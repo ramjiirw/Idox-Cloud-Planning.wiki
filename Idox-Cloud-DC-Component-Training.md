@@ -82,7 +82,7 @@ Application Type: {if $Application->ApplicationType->code == "FULL"}This is a Fu
 
 **IF Null/Empty (No Ward)**  <br>
 
-{if empty ($Application->Applicant->ward_code)}The application has no Ward selected{/if}
+{if empty ($Application->Applicant->ward_code)}The application has no Ward selected{/if}   <br><br>
 
 **IF Else (If No Agent then Applicant)**  <br>
 
@@ -91,6 +91,31 @@ Application Type: {if $Application->ApplicationType->code == "FULL"}This is a Fu
 **IF Else Agents/Applicant's Address (If No Agent then Applicant Name & Address)**  <br>
 
 {If !empty($Application->Agent->surname)} Agent Name & Address: {$Application->Agent->firstname} {$Application->Agent->surname}, {$Application->Agent->Location->formatted_display_address}.{else} Applicant Name & Address: {$Application->Applicant->firstname} {$Application->Applicant->surname}, {$Application->Applicant->Location->formatted_display_address}.{/if}}   <br><br>
+
+## Smarty Loops/Repeats   <br>
+
+**Loops Foreach [Repeat Statements - Decision Conditions]**   <br>
+
+{foreach from=$Assessment->AssessmentConditionsPhraseMap->data item=row}   <br>
+Condition {$row->load_order}. {$row->StandardPhrase->description}   <br>
+{/foreach}    <br> <br>
+
+**Loops Foreach [Repeat Statements - Site Visits] Else**   <br>
+
+Site Visit: {foreach from=$Assessment->SiteVisit->data item=row}   <br>
+{$row->visit_date|date_format:"%d-%m-%Y"} {$row->notes}   <br>
+{foreachelse}   <br>
+No site visits have been entered   <br>
+{/foreach}   <br><br>
+
+**Loops Foreach [Repeat Statements] First or Last**   <br>
+
+First Condition: {foreach from=$Assessment->AssessmentConditionsPhraseMap->data item=row}{if $row@first}{$row->StandardPhrase->description}{/if}{/foreach}   <br><br>
+
+Last Condition: {foreach from=$Assessment->AssessmentConditionsPhraseMap->data item=row}{if $row@last}{$row->StandardPhrase->description}{/if}{/foreach}   <br><br>
+
+
+
 
 
 
