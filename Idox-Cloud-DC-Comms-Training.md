@@ -139,4 +139,4 @@ First Condition: {foreach from=$Assessment->AssessmentConditionsPhraseMap->data 
 
 Last Condition: {foreach from=$Assessment->AssessmentConditionsPhraseMap->data item=row}{if $row@last}{$row->StandardPhrase->description}{/if}{/foreach}   <br><br>
 
-[https://github.com/ramjiirw/Idox-Cloud-Planning/wiki/Idox-Cloud-DC-Comms-Training](Back to top)
+[Back to top](https://github.com/ramjiirw/Idox-Cloud-Planning/wiki/Idox-Cloud-DC-Comms-Training)
