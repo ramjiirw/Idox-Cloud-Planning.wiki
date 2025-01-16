@@ -41,6 +41,8 @@ https://gb-planning-idoxtest.tascomi.com/authgate/  <br><br>
 
  Application Reference: {$Application->application_reference_number}  <br><br>
 
+Applicant: {$Application->Applicant->firstname} {$Application->Applicant->surname}  <br><br>
+
 **Address**  <br>
 
 Site Address One Line: {$Application->SiteAddress->formatted_display_address}  <br>
