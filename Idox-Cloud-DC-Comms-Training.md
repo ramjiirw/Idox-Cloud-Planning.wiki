@@ -17,6 +17,9 @@ Please ensure to action what is required in the form, including <u>the section(s
 ## Course PowerPoint
 
 
+[Idox Cloud DC Communications Training.pdf](https://github.com/user-attachments/files/18444134/Idox.Cloud.DC.Communications.Training.pdf)  </b></b> 
+
+
 ## Course Evaluation
 
 <b> https://www.smartsurvey.co.uk/s/IdoxTraining/ </b> 
