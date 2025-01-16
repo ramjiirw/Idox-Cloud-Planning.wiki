@@ -112,7 +112,7 @@ Application Type: {if $Application->ApplicationType->code == "FULL"}This is a Fu
 
 **IF Else Agents/Applicant's Address (If No Agent then Applicant Name & Address)**  <br>
 
-{If !empty($Application->Agent->surname)} Agent Name & Address: {$Application->Agent->firstname} {$Application->Agent->surname}, {$Application->Agent->Location->formatted_display_address}.{else} Applicant Name & Address: {$Application->Applicant->firstname} {$Application->Applicant->surname}, {$Application->Applicant->Location->formatted_display_address}.{/if}}   <br><br>
+{If !empty($Application->Agent->surname)} Agent Name & Address: {$Application->Agent->firstname} {$Application->Agent->surname}, {$Application->Agent->Location->formatted_display_address}.{else} Applicant Name & Address: {$Application->Applicant->firstname} {$Application->Applicant->surname}, {$Application->Applicant->Location->formatted_display_address}.{/if}   <br><br>
 
 ## Smarty Loops/Repeats   <br>
 
