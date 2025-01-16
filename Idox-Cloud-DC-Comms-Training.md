@@ -21,7 +21,7 @@ Please ensure to action what is required in the form, including <u>the section(s
 
 <b> https://www.smartsurvey.co.uk/s/IdoxTraining/ </b> 
 
-![image](https://github.com/user-attachments/assets/bf1d568c-7cb4-4252-aa94-a2a38f9e7b43)
+![image](https://github.com/user-attachments/assets/9e1d0c10-909d-4ede-a24f-958d849da1b0)
 
 Course to select: **Idox Cloud Communications Training**   <br><br>
 
