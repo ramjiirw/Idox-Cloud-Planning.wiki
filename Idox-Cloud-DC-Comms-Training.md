@@ -70,7 +70,7 @@ This is the Coding for Formatting a date that can be added to the Smarty Code: <
 Formatted Today's Date:  <br>
 {$smarty.now|date_format:"%e %B %Y"}  <br><br>
 
-Format Date: Valid Date: {$Application->valid_date|date_format:"%d/%m/%Y"}  <br>
+Short Date: Valid Date: {$Application->valid_date|date_format:"%d/%m/%Y"}  <br>
 Long Date: Valid Date: {$Application->valid_date|date_format:"%e %B %Y"}  <br>
 
 
