@@ -17,7 +17,7 @@ Please ensure to action what is required in the form, including <u>the section(s
 ## Course PowerPoint
 
 
-[Idox Cloud DC Communications Training.pdf](https://github.com/user-attachments/files/18444134/Idox.Cloud.DC.Communications.Training.pdf)  </b></b> 
+[Idox Cloud DC Communications Training.pdf](https://github.com/user-attachments/files/18444134/Idox.Cloud.DC.Communications.Training.pdf)  <br><br>
 
 
 ## Course Evaluation
