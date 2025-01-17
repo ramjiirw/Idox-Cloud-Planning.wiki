@@ -13,6 +13,10 @@ Please ensure to action what is required in the form, including <u>the section(s
 
 <br>  ![image](https://github.com/user-attachments/assets/ea2a74f9-a6fe-407e-9997-06c39c658e45)  <br><br>
 
+## Course PowerPoint
+
+[Planning Component Module Overview.pdf](https://github.com/user-attachments/files/18457339/Planning.Component.Module.Overview.pdf)
+
 
 ## Idox Cloud Training URL
 
