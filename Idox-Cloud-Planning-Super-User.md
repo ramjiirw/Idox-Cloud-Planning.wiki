@@ -1,8 +1,3 @@
-### Idox Cloud Planning Training URL
-
-https://gb-planning-idoxtest.tascomi.com/authgate/
-
-
 ### Idox Cloud Planning Super User Course Profile
 
 [26541-Planning Super User - 1 day-Course Profile-.pdf](https://github.com/ramjiirw/Idox-Cloud-DM-Super-User/files/15355648/26541-Planning.Super.User.-.1.day-Course.Profile-.pdf)
