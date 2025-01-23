@@ -9,7 +9,7 @@ Please ensure to action what is required in the form, including <u>the section(s
 ![image](https://github.com/user-attachments/assets/b3f4131f-e690-47ae-829a-c147da40eb3a)
 ![image](https://github.com/user-attachments/assets/a937b436-b3c9-49ef-a131-fb0ec549233d)
 
-### Idox Cloud Planning Super User Course Profile
+## Idox Cloud Planning Super User Course Profile
 
 [26541-Planning Super User - 1 day-Course Profile-.pdf](https://github.com/ramjiirw/Idox-Cloud-DM-Super-User/files/15355648/26541-Planning.Super.User.-.1.day-Course.Profile-.pdf)
 
